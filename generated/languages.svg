@@ -104,7 +104,7 @@ div.ellipsis {
 
 <div>
 <span class="progress">
-<span style="background-color: #dea584;width: 34.743%;" class="progress-item"></span><span style="background-color: #e34c26;width: 28.035%;" class="progress-item"></span><span style="background-color: #7355dd;width: 12.136%;" class="progress-item"></span><span style="background-color: #b07219;width: 10.063%;" class="progress-item"></span><span style="background-color: #3572A5;width: 8.579%;" class="progress-item"></span><span style="background-color: #3178c6;width: 3.860%;" class="progress-item"></span><span style="background-color: #89e051;width: 1.171%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 0.520%;" class="progress-item"></span><span style="background-color: #724b3b;width: 0.302%;" class="progress-item"></span><span style="background-color: #663399;width: 0.263%;" class="progress-item"></span><span style="background-color: #44a51c;width: 0.123%;" class="progress-item"></span><span style="background-color: #012456;width: 0.118%;" class="progress-item"></span><span style="background-color: #00ADD8;width: 0.063%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 0.023%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.002%;" class="progress-item"></span>
+<span style="background-color: #dea584;width: 29.699%;" class="progress-item"></span><span style="background-color: #e34c26;width: 27.729%;" class="progress-item"></span><span style="background-color: #7355dd;width: 17.752%;" class="progress-item"></span><span style="background-color: #b07219;width: 9.953%;" class="progress-item"></span><span style="background-color: #3572A5;width: 8.486%;" class="progress-item"></span><span style="background-color: #3178c6;width: 3.818%;" class="progress-item"></span><span style="background-color: #89e051;width: 1.165%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 0.515%;" class="progress-item"></span><span style="background-color: #724b3b;width: 0.299%;" class="progress-item"></span><span style="background-color: #663399;width: 0.260%;" class="progress-item"></span><span style="background-color: #44a51c;width: 0.121%;" class="progress-item"></span><span style="background-color: #012456;width: 0.117%;" class="progress-item"></span><span style="background-color: #00ADD8;width: 0.063%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 0.022%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.002%;" class="progress-item"></span>
 </span>
 </div>
 
@@ -116,7 +116,7 @@ div.ellipsis {
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Rust</span>
-<span class="percent">34.74%</span>
+<span class="percent">29.70%</span>
 </li>
 
 
@@ -125,7 +125,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">HTML</span>
-<span class="percent">28.03%</span>
+<span class="percent">27.73%</span>
 </li>
 
 
@@ -134,7 +134,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">C#</span>
-<span class="percent">12.14%</span>
+<span class="percent">17.75%</span>
 </li>
 
 
@@ -143,7 +143,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Java</span>
-<span class="percent">10.06%</span>
+<span class="percent">9.95%</span>
 </li>
 
 
@@ -152,7 +152,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Python</span>
-<span class="percent">8.58%</span>
+<span class="percent">8.49%</span>
 </li>
 
 
@@ -161,7 +161,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">TypeScript</span>
-<span class="percent">3.86%</span>
+<span class="percent">3.82%</span>
 </li>
 
 
@@ -170,7 +170,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Shell</span>
-<span class="percent">1.17%</span>
+<span class="percent">1.16%</span>
 </li>
 
 
@@ -179,7 +179,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">JavaScript</span>
-<span class="percent">0.52%</span>
+<span class="percent">0.51%</span>
 </li>
 
 
